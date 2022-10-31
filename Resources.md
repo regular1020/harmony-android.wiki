@@ -3,11 +3,11 @@
 ## index
 
 - [color](#color)
-  - [harmony_pink](#harmonypink)
-  - [text_grey](#textgrey)
+  - [harmony_pink](#harmony_pink)
+  - [text_grey](#text_grey)
 - [drawable](#drawable)
-  - [pink_rounded_button](#pinkroundedbutton)
-  - [grey_rounded_box](#greyroundedbox)
+  - [pink_rounded_button](#pink_rounded_button)
+  - [grey_rounded_box](#grey_rounded_box)
 
 ## color
 
